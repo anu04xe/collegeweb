@@ -1,0 +1,63 @@
+/* === GOLD COLORS === */
+.bg-gold {
+  background-color: #ffd700;
+}
+
+.text-gold-light {
+  color: #ffe680;
+}
+
+.text-gold {
+  color: #ffd700;
+}
+
+/* === GOLD GRADIENT TEXT === */
+.gold-gradient {
+  background: linear-gradient(90deg, #ffdd55, #ffcc00, #ffd700, #fff3b0);
+  background-size: 200% 200%;
+  animation: gold-shimmer 3s infinite ease-in-out;
+}
+
+@keyframes gold-shimmer {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* === STRONG GOLD OUTER GLOW === */
+.text-glow-strong {
+  text-shadow:
+    0 0 10px rgba(255, 215, 0, 0.8),
+    0 0 20px rgba(255, 215, 0, 0.6),
+    0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+/* === PULSING DOTS === */
+@keyframes glow-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.7);
+  }
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 1.6s infinite ease-in-out;
+}
+
+.animation-delay-200 {
+  animation-delay: 0.2s;
+}
+
+.animation-delay-400 {
+  animation-delay: 0.4s;
+}
+
+/* === GOLD SWEEP EFFECT (Fixes yellow box issue) === */
+.gold-sweep {
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
